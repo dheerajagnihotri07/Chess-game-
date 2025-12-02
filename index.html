@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Project-chess game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" id="app">
+    <div class="board-wrap">
+        <div class="board" id="board"></div>
+    </div>
+    <div class="controls">
+        <div class="panel">
+            <div class="status">
+                <div>
+                    <div style="font-size:18px;font-weight:700">Stylish Chess</div>
+                    <div class="msg">Play vs Local — click to move. Promotions, castling & en passant supported.</div>
+                </div>
+                <div class="turn" id="turnIndicator"><span class="dot"></span><div id="turnText">White</div></div>
+            </div>
+            <div class="btns" style="margin-top:12px">
+                <button id="undoBtn" class="small">Undo</button>
+                <button id="restartBtn" class="small">Restart</button>
+                <button id="flipBtn" class="small">Flip</button>
+            </div>
+        </div>
+
+        <div class="panel">
+            <div class="log-header"><strong>Move Log</strong><div class="msg" id="resultText"></div></div>
+            <div class="moves" id="moves"></div>
+            <footer>Pieces: ♔ ♕ ♖ ♗ ♘ ♙  /  ♚ ♛ ♜ ♝ ♞ ♟</footer>
+        </div>
+    </div>
+</div>
+
+<div class="overlay" id="overlay">
+    <div class="modal">
+        <div style="font-weight:700">Promote pawn</div>
+        <div class="promo-options" id="promoOptions"></div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
